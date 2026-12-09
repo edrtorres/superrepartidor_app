@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "913445480215",
+    "project_id": "supereconomico-99082",
+    "storage_bucket": "supereconomico-99082.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913445480215:android:78f35822385677942cb952",
+        "android_client_info": {
+          "package_name": "com.example.superrepartidor_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTXX5r7y69uP67URrDwgVSFUrkoYghtw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913445480215:android:5179a2f4456556f52cb952",
+        "android_client_info": {
+          "package_name": "com.uth.supereconomico.flutterdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTXX5r7y69uP67URrDwgVSFUrkoYghtw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
